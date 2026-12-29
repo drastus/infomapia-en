@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8"/>
+		<link rel="icon" href="https://assets.infomapia.com/favicon.ico" sizes="any"/>
+		<link rel="icon" href="https://assets.infomapia.com/favicon.svg" type="image/svg+xml"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1"/>
+		<meta name="author" content="Michał Górny"/>
+		<script>
+			// The panel as the reader left it, before the first paint (src/lib/shell.svelte.ts)
+			try {
+				if (localStorage.getItem('infomapia:panel') === 'collapsed') document.documentElement.dataset.panel = 'collapsed';
+			} catch {}
+			// The color scheme the reader chose, if not the system's (src/lib/shell.svelte.ts)
+			{
+				const theme = document.cookie.match(/(?:^|; )infomapia-theme=(light|dark)(?:;|$)/);
+				if (theme) document.documentElement.dataset.theme = theme[1];
+			}
+		</script>
+		<link href="https://assets.infomapia.com/_app/immutable/entry/start.CqhYG1HD.js" rel="modulepreload">
+		<link href="https://assets.infomapia.com/_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="https://assets.infomapia.com/_app/immutable/chunks/CRzLMJPS.js" rel="modulepreload">
+		<link href="https://assets.infomapia.com/_app/immutable/chunks/DHtI3-pG.js" rel="modulepreload">
+		<link href="https://assets.infomapia.com/_app/immutable/chunks/cJPA-h4G.js" rel="modulepreload">
+		<link href="https://assets.infomapia.com/_app/immutable/chunks/BvXtZsSS.js" rel="modulepreload">
+		<link href="https://assets.infomapia.com/_app/immutable/chunks/CJs1SDqF.js" rel="modulepreload">
+		<link href="https://assets.infomapia.com/_app/immutable/entry/app.CLTSE9Nw.js" rel="modulepreload">
+		<link href="https://assets.infomapia.com/_app/immutable/nodes/0.C4OiDEo8.js" rel="modulepreload">
+		<link href="https://assets.infomapia.com/_app/immutable/chunks/BGxTR13X.js" rel="modulepreload">
+		<link href="https://assets.infomapia.com/_app/immutable/chunks/CZXUSVcD.js" rel="modulepreload">
+		<link href="https://assets.infomapia.com/_app/immutable/chunks/B30_U-eG.js" rel="modulepreload">
+		<link href="https://assets.infomapia.com/_app/immutable/chunks/CjCr1kU-.js" rel="modulepreload">
+		
+		<link href="https://assets.infomapia.com/_app/immutable/assets/markup.DBlmP31s.css" rel="stylesheet">
+		<link href="https://assets.infomapia.com/_app/immutable/assets/load.B38GLPP2.css" rel="stylesheet">
+		<link href="https://assets.infomapia.com/_app/immutable/assets/0.CrXCLSA5.css" rel="stylesheet">
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents">
+			<script>
+				{
+					__sveltekit_4cp92y = {
+						base: "",
+						version: "d1f29ce40e",
+						assets: "https://assets.infomapia.com"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("https://assets.infomapia.com/_app/immutable/entry/start.CqhYG1HD.js").then(async (kit) => {
+						kit.init(__sveltekit_4cp92y);
+						const app = await import("https://assets.infomapia.com/_app/immutable/entry/app.CLTSE9Nw.js");
+						kit.start(app, element);
+					});
+				}
+			</script>
+		</div>
+	</body>
+</html>
